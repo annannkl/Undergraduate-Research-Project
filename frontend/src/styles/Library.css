@@ -1,0 +1,272 @@
+/* ===== LIBRARY PAGE ===== */
+.library-page {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* ===== HEADER ===== */
+.library-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.library-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #0891b2, #06b6d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.library-header h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #f1f5f9;
+    letter-spacing: -1px;
+    line-height: 1;
+}
+
+.library-header p {
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.library-username {
+    color: #0891b2;
+    font-weight: 600;
+}
+
+/* ===== TABS ===== */
+.library-tabs {
+    display: flex;
+    gap: 10px;
+}
+
+.library-tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 24px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(6, 182, 212, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-family: inherit;
+}
+
+.library-tab:hover {
+    border-color: rgba(6, 182, 212, 0.3);
+    color: #0891b2;
+}
+
+.library-tab.active {
+    background: rgba(6, 182, 212, 0.12);
+    border-color: rgba(6, 182, 212, 0.5);
+    color: #0891b2;
+}
+
+.tab-count {
+    background: rgba(6, 182, 212, 0.2);
+    color: #0891b2;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+/* ===== CONTENT ===== */
+.library-content {
+    min-height: 200px;
+}
+
+/* ===== EMPTY STATE ===== */
+.library-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 60px 0;
+    color: rgba(255, 255, 255, 0.25);
+}
+
+.empty-icon {
+    font-size: 3rem;
+    opacity: 0.4;
+}
+
+.library-empty-state p {
+    font-size: 0.95rem;
+    font-style: italic;
+}
+
+.library-empty-state button {
+    padding: 10px 24px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(6, 182, 212, 0.4);
+    background: transparent;
+    color: #0891b2;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-family: inherit;
+}
+
+.library-empty-state button:hover {
+    background: rgba(6, 182, 212, 0.1);
+}
+
+/* ===== LIBRARY GRID ===== */
+.library-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ===== LIBRARY CARD ===== */
+.library-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
+    background: rgba(22, 18, 45, 0.85);
+    border: 1px solid rgba(6, 182, 212, 0.07);
+    border-radius: 14px;
+    transition: all 0.25s ease;
+}
+
+.library-card:hover {
+    border-color: rgba(6, 182, 212, 0.2);
+    background: rgba(255, 255, 255, 0.04);
+}
+
+/* ===== THUMBNAIL ===== */
+.library-thumbnail {
+    position: relative;
+    width: 140px;
+    height: 80px;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+    cursor: pointer;
+    background: #0b1828;
+}
+
+.library-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.library-thumbnail:hover img {
+    transform: scale(1.05);
+}
+
+.library-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #0d0d2e, #1a1440);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(6, 182, 212, 0.3);
+    font-size: 20px;
+}
+
+.library-play-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.library-thumbnail:hover .library-play-overlay {
+    opacity: 1;
+}
+
+/* ===== INFO ===== */
+.library-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.library-info h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #f1f5f9;
+    cursor: pointer;
+    transition: color 0.2s;
+    line-height: 1.3;
+}
+
+.library-info h4:hover {
+    color: #0891b2;
+}
+
+.library-info p {
+    font-size: 0.82rem;
+    color: #0891b2;
+    font-weight: 500;
+}
+
+.library-date {
+    font-size: 0.78rem;
+    color: rgba(255, 255, 255, 0.25);
+}
+
+/* ===== REMOVE BUTTON ===== */
+.library-remove-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(6, 182, 212, 0.12);
+    background: transparent;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.library-remove-btn:hover {
+    background: rgba(239, 68, 68, 0.15);
+    border-color: rgba(239, 68, 68, 0.4);
+    color: #ef4444;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    .library-thumbnail {
+        width: 100px;
+        height: 60px;
+    }
+}

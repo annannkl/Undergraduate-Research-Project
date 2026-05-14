@@ -1,0 +1,309 @@
+/* ===== AUTH PAGE — SPLIT LAYOUT ===== */
+.auth-page {
+    display: flex;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* ===== LEFT BRANDING PANEL ===== */
+.auth-left {
+    flex: 1;
+    position: relative;
+    background: linear-gradient(160deg, #4c1d95 0%, #2e1065 35%, #130d24 70%, #0d0a1a 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+.auth-brand {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    padding: 40px;
+}
+
+.auth-logo-img {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+    mix-blend-mode: screen;
+    filter: drop-shadow(0 8px 24px rgba(139, 92, 246, 0.5));
+}
+
+.auth-brand h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    line-height: 1;
+    background: linear-gradient(135deg, #ffffff, #c4b5fd);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.auth-brand p {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.45);
+    font-weight: 400;
+    max-width: 240px;
+    line-height: 1.6;
+}
+
+/* Decorative rings */
+.auth-deco {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.deco-ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.deco-ring.r1 { width: 500px; height: 500px; top: -180px; right: -180px; }
+.deco-ring.r2 { width: 360px; height: 360px; bottom: -100px; left: -120px; }
+.deco-ring.r3 { width: 240px; height: 240px; top: 50%; left: 50%; transform: translate(-50%, -50%); }
+
+.deco-blob {
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(139, 92, 246, 0.3) 0%, transparent 70%);
+    top: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+    filter: blur(50px);
+}
+
+/* ===== RIGHT FORM PANEL ===== */
+.auth-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 40px;
+    background: #0d0a1a;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* ===== HEADER ===== */
+.auth-header {
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.auth-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #7c3aed, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.auth-header h2 {
+    font-size: 2.6rem;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: -1.5px;
+    line-height: 1;
+}
+
+.auth-header p {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.3);
+    margin-top: 2px;
+}
+
+/* ===== FORM ===== */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.38);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 16px;
+    font-size: 1rem;
+    pointer-events: none;
+    opacity: 0.45;
+    line-height: 1;
+}
+
+.input-wrapper input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1.5px solid rgba(139, 92, 246, 0.18);
+    border-radius: 14px;
+    padding: 15px 16px 15px 46px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.25s ease;
+    font-family: inherit;
+}
+
+.input-wrapper input::placeholder {
+    color: rgba(255, 255, 255, 0.18);
+}
+
+.input-wrapper input:focus {
+    border-color: rgba(139, 92, 246, 0.65);
+    background: rgba(139, 92, 246, 0.06);
+    box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.1);
+}
+
+.input-wrapper:focus-within .input-icon {
+    opacity: 0.85;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+.auth-btn {
+    margin-top: 6px;
+    padding: 16px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #7c3aed, #8b5cf6, #7c3aed);
+    background-size: 200% auto;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    position: relative;
+    overflow: hidden;
+    animation: shimmer 3s linear infinite;
+}
+
+.auth-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, transparent 0%, rgba(255,255,255,0.1) 50%, transparent 100%);
+    transform: translateX(-100%);
+    transition: transform 0.5s ease;
+}
+
+.auth-btn:hover::before {
+    transform: translateX(100%);
+}
+
+.auth-btn:hover {
+    box-shadow: 0 8px 30px rgba(139, 92, 246, 0.55);
+    transform: translateY(-2px);
+}
+
+.auth-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.auth-btn-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    flex-shrink: 0;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ===== MESSAGES ===== */
+.auth-error {
+    font-size: 0.84rem;
+    color: #f87171;
+    background: rgba(248, 113, 113, 0.08);
+    border: 1px solid rgba(248, 113, 113, 0.2);
+    border-radius: 10px;
+    padding: 11px 14px;
+}
+
+.auth-success {
+    font-size: 0.84rem;
+    color: #4ade80;
+    background: rgba(74, 222, 128, 0.08);
+    border: 1px solid rgba(74, 222, 128, 0.2);
+    border-radius: 10px;
+    padding: 11px 14px;
+}
+
+/* ===== SWITCH LINK ===== */
+.auth-switch {
+    margin-top: 32px;
+    text-align: center;
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.25);
+}
+
+.auth-switch span {
+    color: #a78bfa;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: all 0.2s;
+}
+
+.auth-switch span:hover {
+    color: #c4b5fd;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .auth-page { flex-direction: column; }
+    .auth-left { min-height: 220px; flex: none; }
+    .auth-brand h1 { font-size: 2rem; }
+    .auth-right { padding: 32px 20px; }
+}
